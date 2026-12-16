@@ -260,12 +260,8 @@ section {
     border-radius: 25px;
     background: linear-gradient(145deg, #38bdf8, #2563eb, #0c1b2e);
     box-shadow: 0 0 55px rgba(37, 99, 235, 0.25);
-    transform: rotate(2deg);
+    transform: rotate(0deg);
     transition: 0.4s;
-}
-
-.image-border:hover {
-    transform: rotate(0deg) scale(1.03);
 }
 
 .image-border img {
